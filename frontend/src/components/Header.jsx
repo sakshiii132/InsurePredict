@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react'
+﻿import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, Plus } from 'lucide-react'
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 const HEALTH_CHECK_INTERVAL = 30000
 
 const pageTitles = {
@@ -16,7 +16,7 @@ const statusStyles = {
   checking: {
     wrapper: 'bg-slate-100 text-slate-600',
     dot: 'bg-slate-400',
-    label: 'Checking…',
+    label: 'Checkingâ€¦',
   },
   online: {
     wrapper: 'bg-emerald-50 text-emerald-700',

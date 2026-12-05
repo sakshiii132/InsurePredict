@@ -1,6 +1,7 @@
-
-import { useEffect, useState } from 'react'
+﻿import { useEffect, useState } from 'react'
 import { History, RefreshCw, Search, AlertCircle } from 'lucide-react'
+
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 export default function PredictionHistory() {
   const [records, setRecords] = useState([])
@@ -13,7 +14,7 @@ export default function PredictionHistory() {
     setError('')
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/predictions')
+      const response = await fetch(`${API_URL}/predictions`)
 
       if (!response.ok) {
         throw new Error('Unable to retrieve prediction history.')
@@ -37,15 +38,14 @@ export default function PredictionHistory() {
 
     return (
       String(record.prediction_id).includes(query) ||
-      record.sex.toLowerCase().includes(query) ||
-      record.smoker.toLowerCase().includes(query) ||
-      record.region.toLowerCase().includes(query)
+      String(record.sex || '').toLowerCase().includes(query) ||
+      String(record.smoker || '').toLowerCase().includes(query) ||
+      String(record.region || '').toLowerCase().includes(query)
     )
   })
 
   function formatDate(date) {
     if (!date) return '—'
-
     return new Date(date).toLocaleString()
   }
 
@@ -53,7 +53,7 @@ export default function PredictionHistory() {
     return new Intl.NumberFormat('en-US', {
       style: 'currency',
       currency: currency || 'USD',
-    }).format(amount)
+    }).format(Number(amount) || 0)
   }
 
   return (
@@ -80,7 +80,10 @@ export default function PredictionHistory() {
           <h3 className="mt-2 text-2xl font-bold text-slate-900">
             {records.length
               ? formatCurrency(
-                  records.reduce((sum, item) => sum + Number(item.predicted_charges), 0) / records.length,
+                  records.reduce(
+                    (sum, item) => sum + Number(item.predicted_charges || 0),
+                    0
+                  ) / records.length,
                   'USD'
                 )
               : '$0.00'}
@@ -167,7 +170,9 @@ export default function PredictionHistory() {
                     key={record.prediction_id}
                     className="border-b border-slate-100 hover:bg-slate-50"
                   >
-                    <td className="px-4 py-4 font-medium">#{record.prediction_id}</td>
+                    <td className="px-4 py-4 font-medium">
+                      #{record.prediction_id}
+                    </td>
                     <td className="px-4 py-4">{record.age}</td>
                     <td className="px-4 py-4 capitalize">{record.sex}</td>
                     <td className="px-4 py-4">{record.bmi}</td>
@@ -175,7 +180,10 @@ export default function PredictionHistory() {
                     <td className="px-4 py-4 capitalize">{record.smoker}</td>
                     <td className="px-4 py-4 capitalize">{record.region}</td>
                     <td className="px-4 py-4 font-semibold text-slate-900">
-                      {formatCurrency(record.predicted_charges, record.currency)}
+                      {formatCurrency(
+                        record.predicted_charges,
+                        record.currency
+                      )}
                     </td>
                     <td className="whitespace-nowrap px-4 py-4 text-xs text-slate-500">
                       {formatDate(record.created_at)}

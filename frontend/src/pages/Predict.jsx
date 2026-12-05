@@ -1,5 +1,4 @@
-
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { Calculator, User, Activity, RotateCcw } from 'lucide-react'
 
 const initialForm = {
@@ -10,6 +9,9 @@ const initialForm = {
   smoker: 'no',
   region: 'northeast',
 }
+
+const API_URL =
+  import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 
 export default function Predict() {
   const [form, setForm] = useState(initialForm)
@@ -29,7 +31,7 @@ export default function Predict() {
     setResult(null)
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/predict', {
+      const response = await fetch(`${API_URL}/predict`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -105,14 +107,19 @@ export default function Predict() {
               max="100"
               value={form.age}
               onChange={handleChange}
-              placeholder="Enter age (18–100)"
+              placeholder="Enter age (18â€“100)"
               required
             />
           </div>
 
           <div>
             <label className="text-sm font-medium text-slate-700">Gender</label>
-            <select className={inputClass} name="sex" value={form.sex} onChange={handleChange}>
+            <select
+              className={inputClass}
+              name="sex"
+              value={form.sex}
+              onChange={handleChange}
+            >
               <option value="male">Male</option>
               <option value="female">Female</option>
             </select>
@@ -136,16 +143,30 @@ export default function Predict() {
 
           <div>
             <label className="text-sm font-medium text-slate-700">Children</label>
-            <select className={inputClass} name="children" value={form.children} onChange={handleChange}>
+            <select
+              className={inputClass}
+              name="children"
+              value={form.children}
+              onChange={handleChange}
+            >
               {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((number) => (
-                <option key={number} value={number}>{number}</option>
+                <option key={number} value={number}>
+                  {number}
+                </option>
               ))}
             </select>
           </div>
 
           <div>
-            <label className="text-sm font-medium text-slate-700">Smoking Status</label>
-            <select className={inputClass} name="smoker" value={form.smoker} onChange={handleChange}>
+            <label className="text-sm font-medium text-slate-700">
+              Smoking Status
+            </label>
+            <select
+              className={inputClass}
+              name="smoker"
+              value={form.smoker}
+              onChange={handleChange}
+            >
               <option value="no">Non-smoker</option>
               <option value="yes">Smoker</option>
             </select>
@@ -153,7 +174,12 @@ export default function Predict() {
 
           <div>
             <label className="text-sm font-medium text-slate-700">Region</label>
-            <select className={inputClass} name="region" value={form.region} onChange={handleChange}>
+            <select
+              className={inputClass}
+              name="region"
+              value={form.region}
+              onChange={handleChange}
+            >
               <option value="northeast">Northeast</option>
               <option value="northwest">Northwest</option>
               <option value="southeast">Southeast</option>
@@ -196,12 +222,16 @@ export default function Predict() {
               <Activity size={23} />
             </div>
             <div>
-              <h3 className="font-semibold text-slate-900">Prediction Generated</h3>
+              <h3 className="font-semibold text-slate-900">
+                Prediction Generated
+              </h3>
               <p className="text-xs text-slate-500">{result.message}</p>
             </div>
           </div>
 
-          <p className="mt-6 text-sm text-slate-500">Estimated Annual Charges</p>
+          <p className="mt-6 text-sm text-slate-500">
+            Estimated Annual Charges
+          </p>
           <h2 className="mt-1 text-4xl font-bold text-emerald-700">
             {new Intl.NumberFormat('en-US', {
               style: 'currency',

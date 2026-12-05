@@ -1,0 +1,37 @@
+
+# Git
+.git
+.github
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python environments and cache
+**/venv/
+**/venv314/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local databases
+**/*.log
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Backups
+**/*backup*
