@@ -1,32 +1,28 @@
+<div align="center">
+
 # 🩺 InsurePredict
 
 ### Intelligent Medical Insurance Cost Prediction Platform
 
-\<p align="center">
-&#x20; \<strong>Predict. Analyze. Understand.\</strong>
-&#x20; \<br/>
-&#x20; An end-to-end Machine Learning application that predicts medical insurance charges using customer information, with an interactive dashboard and persistent prediction history.
-\</p>
+**Predict. Analyze. Understand.**
 
-\<p align="center">
-&#x20; \<a href="[https://insure-predict-phi.vercel.app/](https://insure-predict-phi.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Live_Demo-Visit_Application-2563EB?style=for-the-badge](https://img.shields.io/badge/🌐_Live_Demo-Visit_Application-2563EB?style=for-the-badge)" alt="Live Demo"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/sakshiii132/InsurePredict](https://github.com/sakshiii132/InsurePredict)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://insurepredict-l9k1.onrender.com/docs](https://insurepredict-l9k1.onrender.com/docs)">
-&#x20;   \<img src="[https://img.shields.io/badge/API-Swagger_Docs-009688?style=for-the-badge&logo=fastapi](https://img.shields.io/badge/API-Swagger_Docs-009688?style=for-the-badge\&logo=fastapi)" alt="API Docs"/>
-&#x20; \</a>
-\</p>
+An end-to-end Machine Learning application that predicts medical insurance charges using customer information, with an interactive dashboard and persistent prediction history.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Deployed-success?style=flat-square](https://img.shields.io/badge/Status-Deployed-success?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
-\</p>
+<br/>
+
+<a href="https://insure-predict-phi.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Application-2563EB?style=for-the-badge" alt="Live Demo"/></a>
+<a href="https://github.com/sakshiii132/InsurePredict"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://insurepredict-l9k1.onrender.com/docs"><img src="https://img.shields.io/badge/API-Swagger_Docs-009688?style=for-the-badge&logo=fastapi" alt="API Docs"/></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Status-Deployed-success?style=flat-square" alt="Status"/>
+<img src="https://img.shields.io/badge/Python-3.14-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+
+</div>
 
 ---
 
@@ -40,6 +36,7 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 
 **The goal:** Demonstrate how a Machine Learning model can be developed, integrated into a backend API, connected to a frontend, stored in a database and deployed as a working application.
 
+> [!NOTE]
 > This application is an educational prediction project. Its estimates are not official insurance quotes or medical advice.
 
 ## 🌟 02. Live Application
@@ -59,7 +56,8 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 - Database: Neon PostgreSQL
 - Container registry: GitHub Container Registry
 
-*Note: The free backend hosting plan may spin down after inactivity, so the first request can take longer.*
+> [!TIP]
+> The free backend hosting plan may spin down after inactivity, so the first request can take longer.
 
 ---
 
@@ -112,9 +110,9 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 
 ### Frontend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css&theme=light](https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css\&theme=light)" alt="Frontend technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css&theme=light" alt="Frontend technologies"/>
+</p>
 
 | Technology   | Purpose                             |
 | ------------ | ----------------------------------- |
@@ -127,9 +125,9 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 
 ### Backend & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,sklearn&theme=light](https://skillicons.dev/icons?i=python,fastapi,sklearn\&theme=light)" alt="Backend technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sklearn&theme=light" alt="Backend technologies"/>
+</p>
 
 | Technology   | Purpose                    |
 | ------------ | -------------------------- |
@@ -143,9 +141,9 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 
 ### Database & ORM
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgresql&theme=light](https://skillicons.dev/icons?i=postgresql\&theme=light)" alt="PostgreSQL"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql&theme=light" alt="PostgreSQL"/>
+</p>
 
 | Technology | Purpose             |
 | ---------- | ------------------- |
@@ -156,9 +154,9 @@ Users can enter customer details, receive a predicted insurance charge, explore 
 
 ### DevOps & Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,github,githubactions,vercel&theme=light](https://skillicons.dev/icons?i=docker,github,githubactions,vercel\&theme=light)" alt="DevOps technologies"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,github,githubactions,vercel&theme=light" alt="DevOps technologies"/>
+</p>
 
 | Technology                | Purpose                       |
 | ------------------------- | ----------------------------- |
@@ -390,9 +388,7 @@ For detailed PowerShell instructions, backend setup, frontend setup, environment
 | POST   | `/predict`     | Generate an insurance cost prediction |
 | GET    | `/predictions` | Retrieve saved prediction history     |
 
-Interactive API documentation:
-
-[Open Swagger UI](https://insurepredict-l9k1.onrender.com/docs)
+Interactive API documentation: [Open Swagger UI](https://insurepredict-l9k1.onrender.com/docs)
 
 ---
 
@@ -434,11 +430,10 @@ After successful CI on `main`:
 - Docker services use isolated containers.
 - Database schema changes are managed through Alembic.
 
-**Important production considerations:**
-
-Before using this application with unrelated public users, implement authentication, authorization and per-user prediction-history isolation. The current prediction-history API does not yet establish individual user access control.
-
-Do not enter real personal, financial or sensitive customer information into the public demo.
+> [!WARNING]
+> Before using this application with unrelated public users, implement authentication, authorization and per-user prediction-history isolation. The current prediction-history API does not yet establish individual user access control.
+>
+> Do not enter real personal, financial or sensitive customer information into the public demo.
 
 ---
 
@@ -486,8 +481,17 @@ git push origin feature/your-feature-name
 
 Interested in Machine Learning, Data Science, AI Engineering and building end-to-end intelligent applications.
 
-\<p>   \<a href="[https://github.com/sakshiii132](https://github.com/sakshiii132)">     \<img src="[https://img.shields.io/badge/GitHub-sakshiii132-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-sakshiii132-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>   \</a>   \<a href="[https://github.com/sakshiii132/InsurePredict](https://github.com/sakshiii132/InsurePredict)">     \<img src="[https://img.shields.io/badge/Project-InsurePredict-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Project-InsurePredict-blue?style=for-the-badge\&logo=github)" alt="Project Repository"/>   \</a> \</p>
+<p>
+  <a href="https://github.com/sakshiii132"><img src="https://img.shields.io/badge/GitHub-sakshiii132-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/></a>
+  <a href="https://github.com/sakshiii132/InsurePredict"><img src="https://img.shields.io/badge/Project-InsurePredict-blue?style=for-the-badge&logo=github" alt="Project Repository"/></a>
+</p>
 
 ---
 
-\<p align="center">   \<strong>Built with Python, Machine Learning and a passion for turning data into useful applications.\</strong>   \<br/>   ⭐ If you find this project interesting, consider giving the repository a star! \</p>
+<div align="center">
+
+**Built with Python, Machine Learning and a passion for turning data into useful applications.**
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+</div>
